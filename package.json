@@ -1,0 +1,27 @@
+{
+    "name": "pdf-chatbot-single-runtime",
+    "version": "1.0.0",
+    "description": "Single runtime version of MERN PDF Chatbot",
+    "main": "app.js",
+    "scripts": {
+        "start": "node app.js",
+        "dev": "node app.js"
+    },
+    "dependencies": {
+        "@google/generative-ai": "^0.24.1",
+        "@langchain/community": "^1.1.12",
+        "@langchain/google-genai": "^2.1.15",
+        "@langchain/openai": "^1.2.5",
+        "@langchain/textsplitters": "^1.0.1",
+        "cors": "^2.8.6",
+        "dotenv": "^17.2.4",
+        "express": "^5.2.1",
+        "langchain": "^1.2.18",
+        "mongoose": "^9.1.6",
+        "multer": "^2.0.2",
+        "pdf-parse": "^2.4.5"
+    },
+    "engines": {
+        "node": ">=16.0.0"
+    }
+}
