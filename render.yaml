@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: pdf-chatbot
+    env: node
+    buildCommand: npm install
+    startCommand: node app.js
+    envVars:
+      - key: GOOGLE_API_KEY
+        sync: false
+      - key: MONGO_URI
+        sync: false
